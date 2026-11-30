@@ -522,3 +522,4 @@ a/jukebox_thumb_music_000521.unity3d,c7624c26576005b0ba1c16d6d0394824,3646844841
 a/jukebox_thumb_music_000522.unity3d,3d271dcf1a3ef0e6df7bfbb823b62f48,d5a27f72d5af750e,common,9059,
 a/jukebox_thumb_music_000523.unity3d,ca5599d8064801c71855497aae89eb08,321b83ffd61b6c12,common,9124,
 a/jukebox_thumb_music_000524.unity3d,cbe46eb5c3a5befc8c2f0a48fb6a1df7,56b08ef50992fe31,common,9142,
+a/jukebox_thumb_music_000525.unity3d,20dc867b7ae09e0841d8af08a2ad945e,7a3f4e2176754049,common,8603,

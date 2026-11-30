@@ -1,1 +1,3 @@
-a/masterdata_master_0003.cdb,6fb68c8d8787c9cd94a5ddd227e391fe,cadd56ef880552d9,every,15170123,
+a/masterdata_master_0003.cdb,70030f0182609d42e5ed6981a2003c7c,09a0933e0a0055cd,every,30409188,
+a/masterdata_master_0004.cdb,cb9938046b2f08303502fe1a3f177168,857a740bd1113507,every,112844800,
+a/masterdata_master_0004.cdb.sig,3b049863334904e9cc6bfe7998eb768b,30abb23d2457dca9,every,256,
