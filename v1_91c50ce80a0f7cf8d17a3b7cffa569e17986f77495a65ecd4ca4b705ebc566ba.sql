@@ -1,6 +1,6 @@
-CREATE TABLE 'v1_91c50ce80a0f7cf8d17a3b7cffa569e17986f77495a65ecd4ca4b705ebc566ba' ('51cdd002164f746ca4e41c5823be971db9a16994f00cdf27b2a21e06a10e8a0d' TEXT NOT NULL, '0c82c34c097f83bda6db04fde10c9ce0f02da29c7218d2703fe89c0cb4fb3381' TEXT NOT NULL, '33cce43a3dabda36d48edae903c5cbc91cd6fef00a6c217746a41bd9e4eb8e55' TEXT NOT NULL, 'f98817d892c600d6cc30e453f0936283d802407472531f9964fe2fe5a37a25aa' INTEGER NOT NULL, PRIMARY KEY('f98817d892c600d6cc30e453f0936283d802407472531f9964fe2fe5a37a25aa'));
-INSERT INTO `v1_91c50ce80a0f7cf8d17a3b7cffa569e17986f77495a65ecd4ca4b705ebc566ba` VALUES ("【加速】", "加速", "ＴＰ回復や行動速度アップにより、キャラのスキルやユニオンバーストの発動数が増加する\n", 1);
-INSERT INTO `v1_91c50ce80a0f7cf8d17a3b7cffa569e17986f77495a65ecd4ca4b705ebc566ba` VALUES ("【弱体】", "弱体", "敵に継続ダメージ系状態異常や弱体効果を付与し、敵を弱体化させる\n", 2);
-INSERT INTO `v1_91c50ce80a0f7cf8d17a3b7cffa569e17986f77495a65ecd4ca4b705ebc566ba` VALUES ("【会心】", "会心", "クリティカルや通常攻撃強化により、攻撃性能を強化する\n", 3);
-INSERT INTO `v1_91c50ce80a0f7cf8d17a3b7cffa569e17986f77495a65ecd4ca4b705ebc566ba` VALUES ("【強化】", "強化", "攻撃力や防御力アップのバフ効果を用いて、キャラを強化する\n", 4);
-INSERT INTO `v1_91c50ce80a0f7cf8d17a3b7cffa569e17986f77495a65ecd4ca4b705ebc566ba` VALUES ("【守備】", "守備", "ＨＰアップやバリア展開により、耐久性能を強化する\n", 5);
+CREATE TABLE 'v1_91c50ce80a0f7cf8d17a3b7cffa569e17986f77495a65ecd4ca4b705ebc566ba' ('33cce43a3dabda36d48edae903c5cbc91cd6fef00a6c217746a41bd9e4eb8e55' TEXT NOT NULL, '51cdd002164f746ca4e41c5823be971db9a16994f00cdf27b2a21e06a10e8a0d' TEXT NOT NULL, 'f98817d892c600d6cc30e453f0936283d802407472531f9964fe2fe5a37a25aa' INTEGER NOT NULL, '0c82c34c097f83bda6db04fde10c9ce0f02da29c7218d2703fe89c0cb4fb3381' TEXT NOT NULL, PRIMARY KEY('f98817d892c600d6cc30e453f0936283d802407472531f9964fe2fe5a37a25aa'));
+INSERT INTO `v1_91c50ce80a0f7cf8d17a3b7cffa569e17986f77495a65ecd4ca4b705ebc566ba` VALUES ("ＴＰ回復や行動速度アップにより、キャラのスキルやユニオンバーストの発動数が増加する\n", "【加速】", 1, "加速");
+INSERT INTO `v1_91c50ce80a0f7cf8d17a3b7cffa569e17986f77495a65ecd4ca4b705ebc566ba` VALUES ("敵に継続ダメージ系状態異常や弱体効果を付与し、敵を弱体化させる\n", "【弱体】", 2, "弱体");
+INSERT INTO `v1_91c50ce80a0f7cf8d17a3b7cffa569e17986f77495a65ecd4ca4b705ebc566ba` VALUES ("クリティカルや通常攻撃強化により、攻撃性能を強化する\n", "【会心】", 3, "会心");
+INSERT INTO `v1_91c50ce80a0f7cf8d17a3b7cffa569e17986f77495a65ecd4ca4b705ebc566ba` VALUES ("攻撃力や防御力アップのバフ効果を用いて、キャラを強化する\n", "【強化】", 4, "強化");
+INSERT INTO `v1_91c50ce80a0f7cf8d17a3b7cffa569e17986f77495a65ecd4ca4b705ebc566ba` VALUES ("ＨＰアップやバリア展開により、耐久性能を強化する\n", "【守備】", 5, "守備");

@@ -1,1 +1,1 @@
-a/princessselect_princessselect.unity3d,65620bb7c8b7f3fe143dfde280c1922c,eb4a03407a7f7347,common,71464259,
+a/princessselect_princessselect.unity3d,c39b67185dfc992e8c5e06b65c58a7d9,584a3652cdb750ad,common,71464271,
